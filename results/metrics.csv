@@ -1,0 +1,5 @@
+model,MAE,RMSE,MAPE(%)
+gru_scratch,0.918,1.513,4.148
+ridge,1.343,1.945,5.965
+persistence,2.765,4.502,9.032
+moving_avg,14.569,19.715,61.565

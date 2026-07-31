@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch  # only needed for src/gru_pytorch_reference.py (optional, run locally)

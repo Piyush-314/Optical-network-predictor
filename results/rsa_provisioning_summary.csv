@@ -1,0 +1,7 @@
+link,reactive_congestion_%,proactive_congestion_%,reactive_avg_idle_Gbps,proactive_avg_idle_Gbps
+L1,0.57,0.0,26.36,26.06
+L2,1.14,0.0,26.14,26.6
+L3,1.14,0.0,26.74,26.59
+L4,1.14,0.0,23.82,24.04
+L5,1.33,0.0,24.68,24.68
+L6,1.14,0.0,24.27,24.04
